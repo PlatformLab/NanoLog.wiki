@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8"  standalone="no"?>
+<svg 
+ width="1152" height="420"
+ viewBox="0 0 1152 420"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+>
+
+<title>Gnuplot</title>
+<desc>Produced by GNUPLOT 5.2 patchlevel 0 </desc>
+
+<g id="gnuplot_canvas">
+
+<rect x="0" y="0" width="1152" height="420" fill="none"/>
+<defs>
+
+	<circle id='gpDot' r='0.5' stroke-width='0.5'/>
+	<path id='gpPt0' stroke-width='0.190' stroke='currentColor' d='M-1,0 h2 M0,-1 v2'/>
+	<path id='gpPt1' stroke-width='0.190' stroke='currentColor' d='M-1,-1 L1,1 M1,-1 L-1,1'/>
+	<path id='gpPt2' stroke-width='0.190' stroke='currentColor' d='M-1,0 L1,0 M0,-1 L0,1 M-1,-1 L1,1 M-1,1 L1,-1'/>
+	<rect id='gpPt3' stroke-width='0.190' stroke='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<rect id='gpPt4' stroke-width='0.190' stroke='currentColor' fill='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<circle id='gpPt5' stroke-width='0.190' stroke='currentColor' cx='0' cy='0' r='1'/>
+	<use xlink:href='#gpPt5' id='gpPt6' fill='currentColor' stroke='none'/>
+	<path id='gpPt7' stroke-width='0.190' stroke='currentColor' d='M0,-1.33 L-1.33,0.67 L1.33,0.67 z'/>
+	<use xlink:href='#gpPt7' id='gpPt8' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt7' id='gpPt9' stroke='currentColor' transform='rotate(180)'/>
+	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
+	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
+	<path id='gpPt13' stroke-width='0.190' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
+	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
+	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
+	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
+	</filter>
+	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
+	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
+	</filter>
+</defs>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,378.0 L1122.8,378.0  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,378.0 L84.8,378.0 M1122.8,378.0 L1112.3,378.0  '/>	<g transform="translate(64.6,382.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,336.5 L1122.8,336.5  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,336.5 L84.8,336.5 M1122.8,336.5 L1112.3,336.5  '/>	<g transform="translate(64.6,341.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 10</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,295.0 L1122.8,295.0  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,295.0 L84.8,295.0 M1122.8,295.0 L1112.3,295.0  '/>	<g transform="translate(64.6,299.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 20</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,253.5 L1122.8,253.5  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,253.5 L84.8,253.5 M1122.8,253.5 L1112.3,253.5  '/>	<g transform="translate(64.6,258.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 30</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,212.0 L1122.8,212.0  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,212.0 L84.8,212.0 M1122.8,212.0 L1112.3,212.0  '/>	<g transform="translate(64.6,216.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 40</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,170.5 L1122.8,170.5  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,170.5 L84.8,170.5 M1122.8,170.5 L1112.3,170.5  '/>	<g transform="translate(64.6,175.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 50</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,129.0 L928.0,129.0 M1113.1,129.0 L1122.8,129.0  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,129.0 L84.8,129.0 M1122.8,129.0 L1112.3,129.0  '/>	<g transform="translate(64.6,133.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 60</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,87.5 L928.0,87.5 M1113.1,87.5 L1122.8,87.5  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,87.5 L84.8,87.5 M1122.8,87.5 L1112.3,87.5  '/>	<g transform="translate(64.6,92.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 70</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M74.3,46.0 L928.0,46.0 M1113.1,46.0 L1122.8,46.0  '/></g>
+<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,46.0 L84.8,46.0 M1122.8,46.0 L1112.3,46.0  '/>	<g transform="translate(64.6,50.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" > 80</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.0,378.0 L189.0,367.5 M189.0,21.1 L189.0,31.6  '/>	<g transform="translate(189.0,403.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >staticString</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M352.8,378.0 L352.8,367.5 M352.8,21.1 L352.8,31.6  '/>	<g transform="translate(352.8,403.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >stringConcat</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M516.6,378.0 L516.6,367.5 M516.6,21.1 L516.6,31.6  '/>	<g transform="translate(516.6,403.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >singleInteger</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M680.5,378.0 L680.5,367.5 M680.5,21.1 L680.5,31.6  '/>	<g transform="translate(680.5,403.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >twoIntegers</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M844.3,378.0 L844.3,367.5 M844.3,21.1 L844.3,31.6  '/>	<g transform="translate(844.3,403.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >singleDouble</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1008.1,378.0 L1008.1,367.5 M1008.1,21.1 L1008.1,31.6  '/>	<g transform="translate(1008.1,403.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >complexFormat</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,21.1 L74.3,378.0 L1122.8,378.0 L1122.8,21.1 L74.3,21.1 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(20.3,199.6) rotate(270)" stroke="none" fill="black" font-family="Verdana" font-size="18.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >Throughput (Millions of Logs/second)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	<g id="gnuplot_plot_1" ><title>NanoLog 100M</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1044.4,46.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" >NanoLog 100M</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1054.1,47.3 1103.4,47.3 1103.4,36.8 1054.1,36.8 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M1054.1,47.3 L1103.4,47.3 L1103.4,36.9 L1054.1,36.9 L1054.1,47.3 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '119.9,378.0 141.1,378.0 141.1,45.9 119.9,45.9 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M119.9,378.0 L119.9,46.0 L141.0,46.0 L141.0,378.0 L119.9,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '283.8,378.0 304.9,378.0 304.9,357.6 283.8,357.6 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M283.8,378.0 L283.8,357.7 L304.8,357.7 L304.8,378.0 L283.8,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '447.6,378.0 468.8,378.0 468.8,199.4 447.6,199.4 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M447.6,378.0 L447.6,199.5 L468.7,199.5 L468.7,378.0 L447.6,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '611.4,378.0 632.6,378.0 632.6,286.6 611.4,286.6 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M611.4,378.0 L611.4,286.7 L632.5,286.7 L632.5,378.0 L611.4,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '775.3,378.0 796.4,378.0 796.4,307.3 775.3,307.3 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M775.3,378.0 L775.3,307.4 L796.3,307.4 L796.3,378.0 L775.3,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '939.1,378.0 960.2,378.0 960.2,332.2 939.1,332.2 '/>
+	</g>
+	<path stroke='rgb(148,   0, 211)'  d='M939.1,378.0 L939.1,332.3 L960.1,332.3 L960.1,378.0 L939.1,378.0 Z  '/></g>
+	</g>
+	<g id="gnuplot_plot_2" ><title>gnuplot_plot_2</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(130.8,42.2)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >80</tspan></text>
+	</g>
+	<g transform="translate(294.6,353.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >4.9</tspan></text>
+	</g>
+	<g transform="translate(458.4,195.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >43</tspan></text>
+	</g>
+	<g transform="translate(622.3,282.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >22</tspan></text>
+	</g>
+	<g transform="translate(786.1,303.6)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >17</tspan></text>
+	</g>
+	<g transform="translate(949.9,328.5)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >11</tspan></text>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_3" ><title>spdlog</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1044.4,67.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" >spdlog</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '1054.1,68.3 1103.4,68.3 1103.4,57.8 1054.1,57.8 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M1054.1,68.3 L1103.4,68.3 L1103.4,57.9 L1054.1,57.9 L1054.1,68.3 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '143.3,378.0 164.5,378.0 164.5,372.9 143.3,372.9 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M143.3,378.0 L143.3,373.0 L164.4,373.0 L164.4,378.0 L143.3,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '307.2,378.0 328.3,378.0 328.3,374.2 307.2,374.2 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M307.2,378.0 L307.2,374.3 L328.2,374.3 L328.2,378.0 L307.2,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '471.0,378.0 492.2,378.0 492.2,374.2 471.0,374.2 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M471.0,378.0 L471.0,374.3 L492.1,374.3 L492.1,378.0 L471.0,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '634.8,378.0 656.0,378.0 656.0,374.6 634.8,374.6 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M634.8,378.0 L634.8,374.7 L655.9,374.7 L655.9,378.0 L634.8,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '798.7,378.0 819.8,378.0 819.8,374.6 798.7,374.6 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M798.7,378.0 L798.7,374.7 L819.7,374.7 L819.7,378.0 L798.7,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '962.5,378.0 983.6,378.0 983.6,374.6 962.5,374.6 '/>
+	</g>
+	<path stroke='rgb(  0, 158, 115)'  d='M962.5,378.0 L962.5,374.7 L983.5,374.7 L983.5,378.0 L962.5,378.0 Z  '/></g>
+	</g>
+	<g id="gnuplot_plot_4" ><title>gnuplot_plot_4</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(155.1,369.2)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.2</tspan></text>
+	</g>
+	<g transform="translate(318.9,370.5)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.9</tspan></text>
+	</g>
+	<g transform="translate(482.7,370.5)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.9</tspan></text>
+	</g>
+	<g transform="translate(646.6,370.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.8</tspan></text>
+	</g>
+	<g transform="translate(810.4,370.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.8</tspan></text>
+	</g>
+	<g transform="translate(974.2,370.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.8</tspan></text>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_5" ><title>Log4j2</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1044.4,88.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" >Log4j2</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '1054.1,89.3 1103.4,89.3 1103.4,78.8 1054.1,78.8 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M1054.1,89.3 L1103.4,89.3 L1103.4,78.9 L1054.1,78.9 L1054.1,89.3 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '166.7,378.0 187.9,378.0 187.9,369.6 166.7,369.6 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M166.7,378.0 L166.7,369.7 L187.8,369.7 L187.8,378.0 L166.7,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '330.6,378.0 351.7,378.0 351.7,370.0 330.6,370.0 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M330.6,378.0 L330.6,370.1 L351.6,370.1 L351.6,378.0 L330.6,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '494.4,378.0 515.6,378.0 515.6,369.6 494.4,369.6 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M494.4,378.0 L494.4,369.7 L515.5,369.7 L515.5,378.0 L494.4,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '658.2,378.0 679.4,378.0 679.4,370.8 658.2,370.8 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M658.2,378.0 L658.2,370.9 L679.3,370.9 L679.3,378.0 L658.2,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '822.1,378.0 843.2,378.0 843.2,369.2 822.1,369.2 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M822.1,378.0 L822.1,369.3 L843.1,369.3 L843.1,378.0 L822.1,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '985.9,378.0 1007.1,378.0 1007.1,371.3 985.9,371.3 '/>
+	</g>
+	<path stroke='rgb( 86, 180, 233)'  d='M985.9,378.0 L985.9,371.4 L1007.0,371.4 L1007.0,378.0 L985.9,378.0 Z  '/></g>
+	</g>
+	<g id="gnuplot_plot_6" ><title>gnuplot_plot_6</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(176.9,361.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >2.0</tspan></text>
+	</g>
+	<g transform="translate(340.7,362.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.9</tspan></text>
+	</g>
+	<g transform="translate(504.5,361.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >2.0</tspan></text>
+	</g>
+	<g transform="translate(668.4,362.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.7</tspan></text>
+	</g>
+	<g transform="translate(832.2,361.3)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >2.1</tspan></text>
+	</g>
+	<g transform="translate(996.0,363.4)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.6</tspan></text>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_7" ><title>boost</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1044.4,109.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" >boost</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '1054.1,110.3 1103.4,110.3 1103.4,99.8 1054.1,99.8 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M1054.1,110.3 L1103.4,110.3 L1103.4,99.9 L1054.1,99.9 L1054.1,110.3 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '190.1,378.0 211.3,378.0 211.3,375.4 190.1,375.4 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M190.1,378.0 L190.1,375.5 L211.2,375.5 L211.2,378.0 L190.1,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '354.0,378.0 375.1,378.0 375.1,375.8 354.0,375.8 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M354.0,378.0 L354.0,375.9 L375.0,375.9 L375.0,378.0 L354.0,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '517.8,378.0 539.0,378.0 539.0,375.8 517.8,375.8 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M517.8,378.0 L517.8,375.9 L538.9,375.9 L538.9,378.0 L517.8,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '681.6,378.0 702.8,378.0 702.8,375.8 681.6,375.8 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M681.6,378.0 L681.6,375.9 L702.7,375.9 L702.7,378.0 L681.6,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '845.5,378.0 866.6,378.0 866.6,375.4 845.5,375.4 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M845.5,378.0 L845.5,375.5 L866.5,375.5 L866.5,378.0 L845.5,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 159,   0)' points = '1009.3,378.0 1030.5,378.0 1030.5,375.8 1009.3,375.8 '/>
+	</g>
+	<path stroke='rgb(230, 159,   0)'  d='M1009.3,378.0 L1009.3,375.9 L1030.4,375.9 L1030.4,378.0 L1009.3,378.0 Z  '/></g>
+	</g>
+	<g id="gnuplot_plot_8" ><title>gnuplot_plot_8</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(201.1,371.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.6</tspan></text>
+	</g>
+	<g transform="translate(364.9,372.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.5</tspan></text>
+	</g>
+	<g transform="translate(528.7,372.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.5</tspan></text>
+	</g>
+	<g transform="translate(692.6,372.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.5</tspan></text>
+	</g>
+	<g transform="translate(856.4,371.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1020.2,372.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.5</tspan></text>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_9" ><title>glog</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1044.4,130.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" >glog</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '1054.1,131.3 1103.4,131.3 1103.4,120.8 1054.1,120.8 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M1054.1,131.3 L1103.4,131.3 L1103.4,120.9 L1054.1,120.9 L1054.1,131.3 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '213.6,378.0 234.7,378.0 234.7,373.7 213.6,373.7 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M213.6,378.0 L213.6,373.8 L234.6,373.8 L234.6,378.0 L213.6,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '377.4,378.0 398.5,378.0 398.5,373.7 377.4,373.7 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M377.4,378.0 L377.4,373.8 L398.4,373.8 L398.4,378.0 L377.4,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '541.2,378.0 562.4,378.0 562.4,373.3 541.2,373.3 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M541.2,378.0 L541.2,373.4 L562.3,373.4 L562.3,378.0 L541.2,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '705.0,378.0 726.2,378.0 726.2,374.2 705.0,374.2 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M705.0,378.0 L705.0,374.3 L726.1,374.3 L726.1,378.0 L705.0,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '868.9,378.0 890.0,378.0 890.0,374.2 868.9,374.2 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M868.9,378.0 L868.9,374.3 L889.9,374.3 L889.9,378.0 L868.9,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(240, 228,  66)' points = '1032.7,378.0 1053.9,378.0 1053.9,375.4 1032.7,375.4 '/>
+	</g>
+	<path stroke='rgb(240, 228,  66)'  d='M1032.7,378.0 L1032.7,375.5 L1053.8,375.5 L1053.8,378.0 L1032.7,378.0 Z  '/></g>
+	</g>
+	<g id="gnuplot_plot_10" ><title>gnuplot_plot_10</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(222.9,365.8)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.0</tspan></text>
+	</g>
+	<g transform="translate(386.7,365.8)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.0</tspan></text>
+	</g>
+	<g transform="translate(550.5,365.4)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >1.1</tspan></text>
+	</g>
+	<g transform="translate(714.4,366.3)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.9</tspan></text>
+	</g>
+	<g transform="translate(878.2,366.3)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.9</tspan></text>
+	</g>
+	<g transform="translate(1042.0,367.5)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >0.6</tspan></text>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_11" ><title>ETW</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1044.4,151.7)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="end">
+		<text><tspan font-family="Verdana" >ETW</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '1054.1,152.3 1103.4,152.3 1103.4,141.8 1054.1,141.8 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M1054.1,152.3 L1103.4,152.3 L1103.4,141.9 L1054.1,141.9 L1054.1,152.3 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '237.0,378.0 258.1,378.0 258.1,355.9 237.0,355.9 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M237.0,378.0 L237.0,356.0 L258.0,356.0 L258.0,378.0 L237.0,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '400.8,378.0 421.9,378.0 421.9,366.7 400.8,366.7 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M400.8,378.0 L400.8,366.8 L421.8,366.8 L421.8,378.0 L400.8,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '564.6,378.0 585.8,378.0 585.8,358.8 564.6,358.8 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M564.6,378.0 L564.6,358.9 L585.7,358.9 L585.7,378.0 L564.6,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '728.4,378.0 749.6,378.0 749.6,359.6 728.4,359.6 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M728.4,378.0 L728.4,359.7 L749.5,359.7 L749.5,378.0 L728.4,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '892.3,378.0 913.4,378.0 913.4,358.8 892.3,358.8 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M892.3,378.0 L892.3,358.9 L913.3,358.9 L913.3,378.0 L892.3,378.0 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 114, 178)' points = '1056.1,378.0 1077.3,378.0 1077.3,364.2 1056.1,364.2 '/>
+	</g>
+	<path stroke='rgb(  0, 114, 178)'  d='M1056.1,378.0 L1056.1,364.3 L1077.2,364.3 L1077.2,378.0 L1056.1,378.0 Z  '/></g>
+	</g>
+	<g id="gnuplot_plot_12" ><title>gnuplot_plot_12</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(247.2,352.2)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >5.3</tspan></text>
+	</g>
+	<g transform="translate(411.0,363.0)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >2.7</tspan></text>
+	</g>
+	<g transform="translate(574.8,355.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >4.6</tspan></text>
+	</g>
+	<g transform="translate(738.7,355.9)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >4.4</tspan></text>
+	</g>
+	<g transform="translate(902.5,355.1)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >4.6</tspan></text>
+	</g>
+	<g transform="translate(1066.3,360.5)" stroke="none" fill="black" font-family="Verdana" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Verdana" >3.3</tspan></text>
+	</g>
+</g>
+	</g>
+<g fill="none" color="white" stroke="black" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.3,21.1 L74.3,378.0 L1122.8,378.0 L1122.8,21.1 L74.3,21.1 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+</g>
+</svg>
+
